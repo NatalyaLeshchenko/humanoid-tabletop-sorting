@@ -1,0 +1,1770 @@
+{
+  "root": "/World/humanoid/pelvis",
+  "joints": [
+    {
+      "name": "body_yaw_joint",
+      "parent": "/World/humanoid/pelvis",
+      "child": "/World/humanoid/body_yaw_link",
+      "p0": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q0": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "p1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q1": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "revolute": true,
+      "axis": "Z",
+      "sign": 1
+    },
+    {
+      "name": "hip_roll_l_joint",
+      "parent": "/World/humanoid/pelvis",
+      "child": "/World/humanoid/hip_roll_l_link",
+      "p0": [
+        0.0,
+        0.02800000086426735,
+        -0.08569999784231186
+      ],
+      "q0": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "p1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q1": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "revolute": true,
+      "axis": "X",
+      "sign": 1
+    },
+    {
+      "name": "hip_roll_r_joint",
+      "parent": "/World/humanoid/pelvis",
+      "child": "/World/humanoid/hip_roll_r_link",
+      "p0": [
+        0.0,
+        -0.02800000086426735,
+        -0.08569999784231186
+      ],
+      "q0": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "p1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q1": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "revolute": true,
+      "axis": "X",
+      "sign": 1
+    },
+    {
+      "name": "FixedJoint",
+      "parent": "/World/humanoid/pelvis",
+      "child": "/World",
+      "p0": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q0": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "p1": [
+        0.0,
+        0.0,
+        0.9879999756813049
+      ],
+      "q1": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "revolute": false,
+      "sign": -1
+    },
+    {
+      "name": "shoulder_pitch_l_joint",
+      "parent": "/World/humanoid/body_yaw_link",
+      "child": "/World/humanoid/shoulder_pitch_l_link",
+      "p0": [
+        0.0,
+        0.14539000391960144,
+        0.37720999121665955
+      ],
+      "q0": [
+        0.043619126081466675,
+        0.0,
+        0.0,
+        0.9990482330322266
+      ],
+      "p1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q1": [
+        9.762572972249473e-10,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "revolute": true,
+      "axis": "Y",
+      "sign": 1
+    },
+    {
+      "name": "shoulder_pitch_r_joint",
+      "parent": "/World/humanoid/body_yaw_link",
+      "child": "/World/humanoid/shoulder_pitch_r_link",
+      "p0": [
+        0.0,
+        -0.14539000391960144,
+        0.37720999121665955
+      ],
+      "q0": [
+        -0.043619126081466675,
+        0.0,
+        0.0,
+        0.9990482330322266
+      ],
+      "p1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q1": [
+        -9.762572972249473e-10,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "revolute": true,
+      "axis": "Y",
+      "sign": 1
+    },
+    {
+      "name": "head_yaw_joint",
+      "parent": "/World/humanoid/body_yaw_link",
+      "child": "/World/humanoid/head_yaw_link",
+      "p0": [
+        -0.0020000000949949026,
+        0.0,
+        0.5650799870491028
+      ],
+      "q0": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "p1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q1": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "revolute": true,
+      "axis": "Z",
+      "sign": 1
+    },
+    {
+      "name": "hip_pitch_l_joint",
+      "parent": "/World/humanoid/hip_roll_l_link",
+      "child": "/World/humanoid/hip_pitch_l_link",
+      "p0": [
+        0.0,
+        0.12200000882148743,
+        -0.04599999636411667
+      ],
+      "q0": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "p1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q1": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "revolute": true,
+      "axis": "Y",
+      "sign": 1
+    },
+    {
+      "name": "hip_pitch_r_joint",
+      "parent": "/World/humanoid/hip_roll_r_link",
+      "child": "/World/humanoid/hip_pitch_r_link",
+      "p0": [
+        0.0,
+        -0.1218000054359436,
+        -0.04599999636411667
+      ],
+      "q0": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "p1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q1": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "revolute": true,
+      "axis": "Y",
+      "sign": 1
+    },
+    {
+      "name": "shoulder_roll_l_joint",
+      "parent": "/World/humanoid/shoulder_pitch_l_link",
+      "child": "/World/humanoid/shoulder_roll_l_link",
+      "p0": [
+        0.0,
+        0.06800000369548798,
+        -5.699590133190213e-09
+      ],
+      "q0": [
+        9.762572972249473e-10,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "p1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q1": [
+        9.762572972249473e-10,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "revolute": true,
+      "axis": "X",
+      "sign": 1
+    },
+    {
+      "name": "shoulder_roll_r_joint",
+      "parent": "/World/humanoid/shoulder_pitch_r_link",
+      "child": "/World/humanoid/shoulder_roll_r_link",
+      "p0": [
+        0.0,
+        -0.06800000369548798,
+        -5.699590133190213e-09
+      ],
+      "q0": [
+        -9.762572972249473e-10,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "p1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q1": [
+        -9.762572972249473e-10,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "revolute": true,
+      "axis": "X",
+      "sign": 1
+    },
+    {
+      "name": "head_pitch_joint",
+      "parent": "/World/humanoid/head_yaw_link",
+      "child": "/World/humanoid/head_pitch_link",
+      "p0": [
+        0.014550000429153442,
+        0.0,
+        0.030399978160858154
+      ],
+      "q0": [
+        0.0,
+        0.13052645325660706,
+        0.0,
+        0.9914448261260986
+      ],
+      "p1": [
+        2.7755575615628914e-17,
+        0.0,
+        1.1102230246251565e-16
+      ],
+      "q1": [
+        0.0,
+        -6.865044088755212e-09,
+        0.0,
+        1.0
+      ],
+      "revolute": true,
+      "axis": "Y",
+      "sign": 1
+    },
+    {
+      "name": "hip_yaw_l_joint",
+      "parent": "/World/humanoid/hip_pitch_l_link",
+      "child": "/World/humanoid/hip_yaw_l_link",
+      "p0": [
+        0.0,
+        0.0,
+        -0.10199999809265137
+      ],
+      "q0": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "p1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q1": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "revolute": true,
+      "axis": "Z",
+      "sign": 1
+    },
+    {
+      "name": "hip_yaw_r_joint",
+      "parent": "/World/humanoid/hip_pitch_r_link",
+      "child": "/World/humanoid/hip_yaw_r_link",
+      "p0": [
+        0.0,
+        0.0,
+        -0.10199999809265137
+      ],
+      "q0": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "p1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q1": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "revolute": true,
+      "axis": "Z",
+      "sign": 1
+    },
+    {
+      "name": "shoulder_yaw_l_joint",
+      "parent": "/World/humanoid/shoulder_roll_l_link",
+      "child": "/World/humanoid/shoulder_yaw_l_link",
+      "p0": [
+        0.0,
+        -6.205396752001491e-10,
+        -0.10250000655651093
+      ],
+      "q0": [
+        9.762572972249473e-10,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "p1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q1": [
+        9.762572972249473e-10,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "revolute": true,
+      "axis": "Z",
+      "sign": 1
+    },
+    {
+      "name": "shoulder_yaw_r_joint",
+      "parent": "/World/humanoid/shoulder_roll_r_link",
+      "child": "/World/humanoid/shoulder_yaw_r_link",
+      "p0": [
+        0.0,
+        6.205396752001491e-10,
+        -0.10250000655651093
+      ],
+      "q0": [
+        -9.762572972249473e-10,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "p1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q1": [
+        -9.762572972249473e-10,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "revolute": true,
+      "axis": "Z",
+      "sign": 1
+    },
+    {
+      "name": "head_roll_joint",
+      "parent": "/World/humanoid/head_pitch_link",
+      "child": "/World/humanoid/head_roll_link",
+      "p0": [
+        2.7755575615628914e-17,
+        0.0,
+        1.1102230246251565e-16
+      ],
+      "q0": [
+        0.0,
+        -6.865044088755212e-09,
+        0.0,
+        1.0
+      ],
+      "p1": [
+        2.7755575615628914e-17,
+        0.0,
+        1.1102230246251565e-16
+      ],
+      "q1": [
+        0.0,
+        -6.865044088755212e-09,
+        0.0,
+        1.0
+      ],
+      "revolute": true,
+      "axis": "X",
+      "sign": 1
+    },
+    {
+      "name": "knee_pitch_l_joint",
+      "parent": "/World/humanoid/hip_yaw_l_link",
+      "child": "/World/humanoid/knee_pitch_l_link",
+      "p0": [
+        0.0,
+        -4.2825937271118164e-05,
+        -0.2980000376701355
+      ],
+      "q0": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "p1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q1": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "revolute": true,
+      "axis": "Y",
+      "sign": 1
+    },
+    {
+      "name": "knee_pitch_r_joint",
+      "parent": "/World/humanoid/hip_yaw_r_link",
+      "child": "/World/humanoid/knee_pitch_r_link",
+      "p0": [
+        0.0,
+        0.00015000998973846436,
+        -0.2980000376701355
+      ],
+      "q0": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "p1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q1": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "revolute": true,
+      "axis": "Y",
+      "sign": 1
+    },
+    {
+      "name": "elbow_pitch_l_joint",
+      "parent": "/World/humanoid/shoulder_yaw_l_link",
+      "child": "/World/humanoid/elbow_pitch_l_link",
+      "p0": [
+        0.019999999552965164,
+        9.53022372129908e-09,
+        -0.19750000536441803
+      ],
+      "q0": [
+        9.762572972249473e-10,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "p1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q1": [
+        9.762572972249473e-10,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "revolute": true,
+      "axis": "Y",
+      "sign": 1
+    },
+    {
+      "name": "elbow_pitch_r_joint",
+      "parent": "/World/humanoid/shoulder_yaw_r_link",
+      "child": "/World/humanoid/elbow_pitch_r_link",
+      "p0": [
+        0.019999999552965164,
+        -9.53022372129908e-09,
+        -0.19750000536441803
+      ],
+      "q0": [
+        -9.762572972249473e-10,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "p1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q1": [
+        -9.762572972249473e-10,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "revolute": true,
+      "axis": "Y",
+      "sign": 1
+    },
+    {
+      "name": "ankle_pitch_l_joint",
+      "parent": "/World/humanoid/knee_pitch_l_link",
+      "child": "/World/humanoid/ankle_pitch_l_link",
+      "p0": [
+        0.0,
+        0.0,
+        -0.3999999761581421
+      ],
+      "q0": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "p1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q1": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "revolute": true,
+      "axis": "Y",
+      "sign": 1
+    },
+    {
+      "name": "ankle_pitch_r_joint",
+      "parent": "/World/humanoid/knee_pitch_r_link",
+      "child": "/World/humanoid/ankle_pitch_r_link",
+      "p0": [
+        0.0,
+        0.0007498115301132202,
+        -0.3999999761581421
+      ],
+      "q0": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "p1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q1": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "revolute": true,
+      "axis": "Y",
+      "sign": 1
+    },
+    {
+      "name": "elbow_yaw_l_joint",
+      "parent": "/World/humanoid/elbow_pitch_l_link",
+      "child": "/World/humanoid/elbow_yaw_l_link",
+      "p0": [
+        -0.019999999552965164,
+        6.054804213562193e-09,
+        -0.05429999902844429
+      ],
+      "q0": [
+        9.762572972249473e-10,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "p1": [
+        0.0,
+        -1.6233922539576895e-10,
+        -1.8555572633971451e-09
+      ],
+      "q1": [
+        9.762572972249473e-10,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "revolute": true,
+      "axis": "Z",
+      "sign": 1
+    },
+    {
+      "name": "elbow_yaw_r_joint",
+      "parent": "/World/humanoid/elbow_pitch_r_link",
+      "child": "/World/humanoid/elbow_yaw_r_link",
+      "p0": [
+        -0.019999999552965164,
+        -6.054804213562193e-09,
+        -0.05429999902844429
+      ],
+      "q0": [
+        -9.762572972249473e-10,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "p1": [
+        0.0,
+        1.6233922539576895e-10,
+        -1.8555572633971451e-09
+      ],
+      "q1": [
+        -9.762572972249473e-10,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "revolute": true,
+      "axis": "Z",
+      "sign": 1
+    },
+    {
+      "name": "ankle_roll_l_joint",
+      "parent": "/World/humanoid/ankle_pitch_l_link",
+      "child": "/World/humanoid/ankle_roll_l_link",
+      "p0": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q0": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "p1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q1": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "revolute": true,
+      "axis": "X",
+      "sign": 1
+    },
+    {
+      "name": "ankle_roll_r_joint",
+      "parent": "/World/humanoid/ankle_pitch_r_link",
+      "child": "/World/humanoid/ankle_roll_r_link",
+      "p0": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q0": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "p1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q1": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "revolute": true,
+      "axis": "X",
+      "sign": 1
+    },
+    {
+      "name": "wrist_pitch_l_joint",
+      "parent": "/World/humanoid/elbow_yaw_l_link",
+      "child": "/World/humanoid/wrist_pitch_l_link",
+      "p0": [
+        0.0,
+        0.0019999982323497534,
+        -0.18870000541210175
+      ],
+      "q0": [
+        9.762572972249473e-10,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "p1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q1": [
+        9.762572972249473e-10,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "revolute": true,
+      "axis": "Y",
+      "sign": 1
+    },
+    {
+      "name": "wrist_pitch_r_joint",
+      "parent": "/World/humanoid/elbow_yaw_r_link",
+      "child": "/World/humanoid/wrist_pitch_r_link",
+      "p0": [
+        0.0,
+        -0.0019999982323497534,
+        -0.18870000541210175
+      ],
+      "q0": [
+        -9.762572972249473e-10,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "p1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q1": [
+        -9.762572972249473e-10,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "revolute": true,
+      "axis": "Y",
+      "sign": 1
+    },
+    {
+      "name": "wrist_roll_l_joint",
+      "parent": "/World/humanoid/wrist_pitch_l_link",
+      "child": "/World/humanoid/wrist_roll_l_link",
+      "p0": [
+        5.048499588156119e-05,
+        3.5628706651635866e-09,
+        -0.020000001415610313
+      ],
+      "q0": [
+        9.762572972249473e-10,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "p1": [
+        0.0,
+        -2.11950124118232e-09,
+        -2.4226157080420307e-08
+      ],
+      "q1": [
+        9.762572972249473e-10,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "revolute": true,
+      "axis": "X",
+      "sign": 1
+    },
+    {
+      "name": "wrist_roll_r_joint",
+      "parent": "/World/humanoid/wrist_pitch_r_link",
+      "child": "/World/humanoid/wrist_roll_r_link",
+      "p0": [
+        5.048499588156119e-05,
+        -3.5628706651635866e-09,
+        -0.020000001415610313
+      ],
+      "q0": [
+        -9.762572972249473e-10,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "p1": [
+        5.048499588156119e-05,
+        2.11950124118232e-09,
+        -2.4226157080420307e-08
+      ],
+      "q1": [
+        -9.762572972249473e-10,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "revolute": true,
+      "axis": "X",
+      "sign": 1
+    },
+    {
+      "name": "FixedJoint",
+      "parent": "/World/humanoid/wrist_roll_l_link",
+      "child": "/World/humanoid/L_tcp_link",
+      "p0": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q0": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "p1": [
+        5.048499588156119e-05,
+        0.0009468807256780565,
+        0.08480488508939743
+      ],
+      "q1": [
+        -2.6153094268011046e-07,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "revolute": false,
+      "sign": -1
+    },
+    {
+      "name": "FixedJoint",
+      "parent": "/World/humanoid/wrist_roll_r_link",
+      "child": "/World/humanoid/R_tcp_link",
+      "p0": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q0": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "p1": [
+        4.8345464588302534e-30,
+        -0.0009468842181377113,
+        0.08480490744113922
+      ],
+      "q1": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "revolute": false,
+      "sign": -1
+    },
+    {
+      "name": "FixedJoint",
+      "parent": "/World/humanoid/L_tcp_link",
+      "child": "/World/humanoid/handleft9183/base_link",
+      "p0": [
+        3.280147584783121e-30,
+        -5.316500391927548e-05,
+        -0.0006076787831261754
+      ],
+      "q0": [
+        0.5000000596046448,
+        0.5000000596046448,
+        0.4999999701976776,
+        0.4999999701976776
+      ],
+      "p1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q1": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "revolute": false,
+      "sign": 1
+    },
+    {
+      "name": "FixedJoint",
+      "parent": "/World/humanoid/R_tcp_link",
+      "child": "/World/humanoid/handright9253/base_link",
+      "p0": [
+        3.280147584783121e-30,
+        5.31605001015123e-05,
+        -0.0006076551508158445
+      ],
+      "q0": [
+        -0.49999991059303284,
+        0.5000001192092896,
+        0.49999985098838806,
+        -0.5000001192092896
+      ],
+      "p1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q1": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "revolute": false,
+      "sign": 1
+    },
+    {
+      "name": "left_index_1_joint",
+      "parent": "/World/humanoid/handleft9183/base_link",
+      "child": "/World/humanoid/handleft9183/Link3",
+      "p0": [
+        0.004656554199755192,
+        -0.13124117255210876,
+        0.026979703456163406
+      ],
+      "q0": [
+        -1.1862793769523705e-07,
+        0.017450479790568352,
+        0.9998477101325989,
+        5.599490123131545e-06
+      ],
+      "p1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q1": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "revolute": true,
+      "axis": "Z",
+      "sign": 1
+    },
+    {
+      "name": "left_middle_1_joint",
+      "parent": "/World/humanoid/handleft9183/base_link",
+      "child": "/World/humanoid/handleft9183/Link13",
+      "p0": [
+        0.004653455689549446,
+        -0.13163220882415771,
+        0.009000021032989025
+      ],
+      "q0": [
+        -4.3826645423905575e-08,
+        -1.8594415678307996e-06,
+        1.0,
+        1.916333712870255e-05
+      ],
+      "p1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q1": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "revolute": true,
+      "axis": "Z",
+      "sign": 1
+    },
+    {
+      "name": "left_ring_1_joint",
+      "parent": "/World/humanoid/handleft9183/base_link",
+      "child": "/World/humanoid/handleft9183/Link23",
+      "p0": [
+        0.004656786099076271,
+        -0.13124364614486694,
+        -0.009945672936737537
+      ],
+      "q0": [
+        4.020506821689196e-06,
+        -0.026179032400250435,
+        0.9996572732925415,
+        -2.332756412215531e-05
+      ],
+      "p1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q1": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "revolute": true,
+      "axis": "Z",
+      "sign": 1
+    },
+    {
+      "name": "left_little_1_joint",
+      "parent": "/World/humanoid/handleft9183/base_link",
+      "child": "/World/humanoid/handleft9183/Link33",
+      "p0": [
+        0.0046551162376999855,
+        -0.1298641860485077,
+        -0.028844814747571945
+      ],
+      "q0": [
+        4.632526270142989e-06,
+        -0.05234013497829437,
+        0.9986293315887451,
+        -2.863944973796606e-05
+      ],
+      "p1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q1": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "revolute": true,
+      "axis": "Z",
+      "sign": 1
+    },
+    {
+      "name": "left_thumb_1_joint",
+      "parent": "/World/humanoid/handleft9183/base_link",
+      "child": "/World/humanoid/handleft9183/Link43",
+      "p0": [
+        -0.011765696108341217,
+        -0.0631997212767601,
+        0.016773054376244545
+      ],
+      "q0": [
+        -0.49999719858169556,
+        -0.4999992251396179,
+        0.5000119209289551,
+        -0.49999165534973145
+      ],
+      "p1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q1": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "revolute": true,
+      "axis": "Z",
+      "sign": 1
+    },
+    {
+      "name": "right_index_1_joint",
+      "parent": "/World/humanoid/handright9253/base_link",
+      "child": "/World/humanoid/handright9253/Link3",
+      "p0": [
+        0.004688670393079519,
+        -0.13126732409000397,
+        -0.026980651542544365
+      ],
+      "q0": [
+        -2.1363424821174704e-05,
+        -0.017452405765652657,
+        0.9998477101325989,
+        -5.918298597862304e-07
+      ],
+      "p1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q1": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "revolute": true,
+      "axis": "Z",
+      "sign": 1
+    },
+    {
+      "name": "right_ring_1_joint",
+      "parent": "/World/humanoid/handright9253/base_link",
+      "child": "/World/humanoid/handright9253/Link23",
+      "p0": [
+        0.004654158838093281,
+        -0.13118340075016022,
+        0.011094111017882824
+      ],
+      "q0": [
+        -4.2297384084122314e-07,
+        0.026175186038017273,
+        0.999657392501831,
+        1.9150907974108122e-05
+      ],
+      "p1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q1": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "revolute": true,
+      "axis": "Z",
+      "sign": 1
+    },
+    {
+      "name": "right_little_1_joint",
+      "parent": "/World/humanoid/handright9253/base_link",
+      "child": "/World/humanoid/handright9253/Link33",
+      "p0": [
+        0.004653043579310179,
+        -0.12974391877651215,
+        0.029988186433911324
+      ],
+      "q0": [
+        -9.978153912015841e-07,
+        0.05233431234955788,
+        0.998629629611969,
+        1.9125815015286207e-05
+      ],
+      "p1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q1": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "revolute": true,
+      "axis": "Z",
+      "sign": 1
+    },
+    {
+      "name": "right_thumb_1_joint",
+      "parent": "/World/humanoid/handright9253/base_link",
+      "child": "/World/humanoid/handright9253/Link43",
+      "p0": [
+        -0.011382787488400936,
+        -0.05764985457062721,
+        -0.0173850879073143
+      ],
+      "q0": [
+        -0.4999857544898987,
+        0.5000141859054565,
+        -0.5000088214874268,
+        -0.49999120831489563
+      ],
+      "p1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q1": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "revolute": true,
+      "axis": "Z",
+      "sign": 1
+    },
+    {
+      "name": "right_middle_1_joint",
+      "parent": "/World/humanoid/handright9253/base_link",
+      "child": "/World/humanoid/handright9253/Link13",
+      "p0": [
+        0.0046621509827673435,
+        -0.13163267076015472,
+        -0.007849586196243763
+      ],
+      "q0": [
+        1.7961486946660443e-06,
+        -2.1415980100414345e-08,
+        1.0,
+        -1.896687876978831e-06
+      ],
+      "p1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q1": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "revolute": true,
+      "axis": "Z",
+      "sign": 1
+    },
+    {
+      "name": "left_index_2_joint",
+      "parent": "/World/humanoid/handleft9183/Link3",
+      "child": "/World/humanoid/handleft9183/Link4",
+      "p0": [
+        0.006793710868805647,
+        0.037509020417928696,
+        -0.003949994686990976
+      ],
+      "q0": [
+        1.5520578600103363e-08,
+        -1.3387501773820532e-08,
+        -1.7435803911780567e-08,
+        1.0
+      ],
+      "p1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q1": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "revolute": true,
+      "axis": "Z",
+      "sign": 1
+    },
+    {
+      "name": "left_middle_2_joint",
+      "parent": "/World/humanoid/handleft9183/Link13",
+      "child": "/World/humanoid/handleft9183/Link14",
+      "p0": [
+        0.006793685723096132,
+        0.0375090129673481,
+        0.001000013668090105
+      ],
+      "q0": [
+        1.2133540394643205e-08,
+        1.0570555097899614e-08,
+        -3.973157358672097e-09,
+        1.0
+      ],
+      "p1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q1": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "revolute": true,
+      "axis": "Z",
+      "sign": 1
+    },
+    {
+      "name": "left_ring_2_joint",
+      "parent": "/World/humanoid/handleft9183/Link23",
+      "child": "/World/humanoid/handleft9183/Link24",
+      "p0": [
+        0.006793689448386431,
+        0.03750899061560631,
+        0.0010000054026022553
+      ],
+      "q0": [
+        3.755294741836224e-08,
+        -2.2558451107101973e-08,
+        2.6452264823007e-09,
+        1.0
+      ],
+      "p1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q1": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "revolute": true,
+      "axis": "Z",
+      "sign": 1
+    },
+    {
+      "name": "left_little_2_joint",
+      "parent": "/World/humanoid/handleft9183/Link33",
+      "child": "/World/humanoid/handleft9183/Link34",
+      "p0": [
+        0.006793692708015442,
+        0.03750898689031601,
+        0.0010000147158280015
+      ],
+      "q0": [
+        2.9194312745062234e-08,
+        3.521096303416016e-09,
+        1.4701946327022597e-08,
+        1.0
+      ],
+      "p1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q1": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "revolute": true,
+      "axis": "Z",
+      "sign": 1
+    },
+    {
+      "name": "left_thumb_2_joint",
+      "parent": "/World/humanoid/handleft9183/Link43",
+      "child": "/World/humanoid/handleft9183/Link44",
+      "p0": [
+        -0.013663992285728455,
+        -0.015017992816865444,
+        -0.003000029129907489
+      ],
+      "q0": [
+        0.704573392868042,
+        0.05981694534420967,
+        0.05981675162911415,
+        0.7045709490776062
+      ],
+      "p1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q1": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "revolute": true,
+      "axis": "Z",
+      "sign": 1
+    },
+    {
+      "name": "right_index_2_joint",
+      "parent": "/World/humanoid/handright9253/Link3",
+      "child": "/World/humanoid/handright9253/Link4",
+      "p0": [
+        0.007017082069069147,
+        0.03746797516942024,
+        -0.0021499856375157833
+      ],
+      "q0": [
+        -1.1924345955094395e-08,
+        2.8571229826468425e-09,
+        1.9934166317625568e-08,
+        1.0
+      ],
+      "p1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q1": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "revolute": true,
+      "axis": "Z",
+      "sign": 1
+    },
+    {
+      "name": "right_ring_2_joint",
+      "parent": "/World/humanoid/handright9253/Link23",
+      "child": "/World/humanoid/handright9253/Link24",
+      "p0": [
+        0.006793689448386431,
+        0.0375090129673481,
+        -0.0021499861031770706
+      ],
+      "q0": [
+        -1.1052891046858804e-08,
+        2.188479619746886e-09,
+        -2.4207327697922665e-08,
+        1.0
+      ],
+      "p1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q1": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "revolute": true,
+      "axis": "Z",
+      "sign": 1
+    },
+    {
+      "name": "right_little_2_joint",
+      "parent": "/World/humanoid/handright9253/Link33",
+      "child": "/World/humanoid/handright9253/Link34",
+      "p0": [
+        0.006793692708015442,
+        0.0375090055167675,
+        -0.00215002428740263
+      ],
+      "q0": [
+        -8.708496146425659e-10,
+        -7.823543590745885e-09,
+        -1.3145391442037635e-08,
+        1.0
+      ],
+      "p1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q1": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "revolute": true,
+      "axis": "Z",
+      "sign": 1
+    },
+    {
+      "name": "right_thumb_2_joint",
+      "parent": "/World/humanoid/handright9253/Link43",
+      "child": "/World/humanoid/handright9253/Link44",
+      "p0": [
+        -0.012781989760696888,
+        0.013348015956580639,
+        0.0021999988239258528
+      ],
+      "q0": [
+        0.09968467801809311,
+        0.7000463008880615,
+        0.7000436782836914,
+        0.09968429058790207
+      ],
+      "p1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q1": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "revolute": true,
+      "axis": "Z",
+      "sign": 1
+    },
+    {
+      "name": "right_middle_2_joint",
+      "parent": "/World/humanoid/handright9253/Link13",
+      "child": "/World/humanoid/handright9253/Link14",
+      "p0": [
+        0.006793702952563763,
+        0.037508971989154816,
+        -0.002149987267330289
+      ],
+      "q0": [
+        -4.301738965040158e-09,
+        -6.269527674795938e-10,
+        -1.5395976049603632e-08,
+        1.0
+      ],
+      "p1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q1": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "revolute": true,
+      "axis": "Z",
+      "sign": 1
+    },
+    {
+      "name": "left_thumb_3_joint",
+      "parent": "/World/humanoid/handleft9183/Link44",
+      "child": "/World/humanoid/handleft9183/Link47",
+      "p0": [
+        -0.04755513370037079,
+        0.021630117669701576,
+        -0.008999735116958618
+      ],
+      "q0": [
+        -7.362114047282375e-07,
+        1.4775348518014653e-06,
+        -6.343156542243378e-07,
+        1.0
+      ],
+      "p1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q1": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "revolute": true,
+      "axis": "Z",
+      "sign": 1
+    },
+    {
+      "name": "right_thumb_3_joint",
+      "parent": "/World/humanoid/handright9253/Link44",
+      "child": "/World/humanoid/handright9253/Link47",
+      "p0": [
+        0.04755570739507675,
+        0.021629970520734787,
+        -0.0037499875761568546
+      ],
+      "q0": [
+        -5.465316917252494e-06,
+        1.0,
+        -1.1909359045603196e-06,
+        2.122402293025516e-06
+      ],
+      "p1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q1": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "revolute": true,
+      "axis": "Z",
+      "sign": 1
+    },
+    {
+      "name": "left_thumb_4_joint",
+      "parent": "/World/humanoid/handleft9183/Link47",
+      "child": "/World/humanoid/handleft9183/Link48",
+      "p0": [
+        -0.01676301285624504,
+        0.023078996688127518,
+        -0.0005500136176124215
+      ],
+      "q0": [
+        -1.5345650083986584e-08,
+        4.480187748567843e-11,
+        -1.7510037864099104e-09,
+        1.0
+      ],
+      "p1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q1": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "revolute": true,
+      "axis": "Z",
+      "sign": 1
+    },
+    {
+      "name": "right_thumb_4_joint",
+      "parent": "/World/humanoid/handright9253/Link47",
+      "child": "/World/humanoid/handright9253/Link48",
+      "p0": [
+        -0.01676301471889019,
+        0.023078978061676025,
+        -0.0025500045157969
+      ],
+      "q0": [
+        -7.695859061129795e-09,
+        4.221583971286691e-09,
+        -2.1359889412764232e-09,
+        1.0
+      ],
+      "p1": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "q1": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ],
+      "revolute": true,
+      "axis": "Z",
+      "sign": 1
+    }
+  ]
+}

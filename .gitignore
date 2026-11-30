@@ -1,0 +1,8 @@
+build/
+install/
+log/
+nssr-uwt-polygon
+__pycache__/
+vision/config/
+vision/observations/
+vision/latest_observation.txt
